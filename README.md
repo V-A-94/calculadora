@@ -24,3 +24,5 @@ El funcionamiento de la app es el siguiente:
 
 ## ¿Para qué se utiliza?
 Esta app se utiliza como una herramienta para resolver cálculos matemáticos básicos de manera rápida e intuitiva desde un dispositivo móvil.
+
+https://github.com/user-attachments/assets/4f8d8421-24ae-43ce-8f5b-72bce4966d8d
